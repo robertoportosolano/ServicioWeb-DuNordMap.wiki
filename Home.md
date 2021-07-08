@@ -9,6 +9,3 @@ ejemplo: http://50.63.188.39:8080/HelloWorld/resources/Uninorte/getCercanos?pos=
 Servicio 2: getInformación -> regresa información de un edificio dado un id
 ejemplo: http://50.63.188.39:8080/HelloWorld/resources/Uninorte/getInformacion?id=Bloque3
 
-cualquier inquietud estaré atento
-
-saludos,
