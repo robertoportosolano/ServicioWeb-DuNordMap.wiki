@@ -153,4 +153,3 @@ Json, con una lista de contiene la siguiente estructura
 ["DuNordPlaza","CafeDuNord"]
 URL: http://50.63.188.39:8080/HelloWorld/resources/Uninorte/getLugaresComida
 
-
